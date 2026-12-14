@@ -1,0 +1,23 @@
+[
+    {
+        "id": "6b1a6a0130b64",
+        "title": "PAGE1",
+        "url": "\/superset_embed_test1.php",
+        "notes": "Testes para SuperSet embed dashboard",
+        "added": "2026-12-10 08:59"
+    },
+    {
+        "id": "6b1a7cac08341",
+        "title": "EMBED TEST PAGE 1",
+        "url": "\/superset_workload.php",
+        "notes": "Test com embed",
+        "added": "2026-12-10 10:19"
+    },
+    {
+        "id": "6b1aca06b2317",
+        "title": "EMBED TEST PAGE 2",
+        "url": "\/superset_workload_2.php",
+        "notes": "Dashboard Estat\u00edstica",
+        "added": "2026-12-10 15:49"
+    }
+]
